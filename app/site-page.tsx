@@ -300,7 +300,7 @@ export default function SitePage({ t }: { t: Content }) {
                   <p className="field__error" id="f-name-err" hidden>{f.nameErr}</p></div>
                 <div className="field"><label htmlFor="f-email">{f.email}</label>
                   {f.contact === 'whatsapp'
-                    ? <input id="f-email" name="whatsapp" type="tel" autoComplete="tel" inputMode="tel" pattern="[0-9+\(\)\- ]{7,22}" placeholder="+7" required aria-describedby="f-email-err" />
+                    ? <input id="f-email" name="whatsapp" type="tel" autoComplete="tel" inputMode="tel" pattern="[0-9+\(\)\- ]{7,22}" placeholder={t.lang === 'ru' ? '+7' : '+1'} required aria-describedby="f-email-err" />
                     : <input id="f-email" name="email" type="email" autoComplete="email" inputMode="email" required aria-describedby="f-email-err" />}
                   <p className="field__error" id="f-email-err" hidden>{f.emailErr}</p></div>
                 <div className="field"><label htmlFor="f-site">{f.site}</label>

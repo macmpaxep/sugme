@@ -162,8 +162,8 @@ export const en: Content = {
       { icon: 'zoom-icon', title: 'Prefer Zoom?', time: '1m', body: 'Reply to the confirmation and we switch' },
     ],
     fields: {
-      name: 'Name', nameErr: 'Write your name.', contact: 'email',
-      email: 'Work email', emailErr: 'Write an email address with an @, like name@clinic.com.',
+      name: 'Name', nameErr: 'Write your name.', contact: 'whatsapp',
+      email: 'WhatsApp contact number', emailErr: 'Write the number with its country code, like +1 555 123 4567.',
       site: 'Business website', siteErr: 'Write your website address.',
       type: 'Type of business', typeErr: 'Write what your business does, like dental clinic.',
       need: 'What should change first', needErr: 'Write one thing you want to fix.',
