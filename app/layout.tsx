@@ -6,8 +6,9 @@ import KitScripts from './kit-scripts';
   type: service (an agency hired by clinics, law firms and trades; site-kind other)
   deal: hero split (re-dealt from film: no film), nav nav-split (no panel: no photographs), close close-type,
         footer footer-columns, rhythm dark-band, buttons arrow, mark wordmark, grounds none
-  palette three-stones (stone ground, olive accent; picked over the first deal, a teal, because the
-        client asked for no blue), type newsreader (Newsreader / Hanken Grotesk)
+  palette paper-grey-brass (newsprint grey, near-black ink, brass accent: dealt for law and consulting,
+        chosen after the client asked for a more corporate look and no blue), type schibsted (Schibsted Grotesk),
+        radius sharp
   moments: pinned-chapters in #how
 */
 
@@ -31,7 +32,7 @@ export const viewport: Viewport = {
   width: 'device-width',
   initialScale: 1,
   viewportFit: 'cover',
-  themeColor: '#eeecea',
+  themeColor: '#e8e8e3',
 };
 
 const BEFORE_PAINT = `document.documentElement.classList.add('m-enter');setTimeout(()=>document.documentElement.classList.add('m-enter-done'),700);document.documentElement.classList.add('mo-js');setTimeout(()=>document.documentElement.classList.add('mo-safe'),2500);`;
@@ -41,7 +42,7 @@ export default function RootLayout({ children }: { children: ReactNode }) {
     <html
       lang="en"
       data-type="service"
-      data-radius="soft"
+      data-radius="sharp"
       data-buttons="arrow"
       data-motion=""
       suppressHydrationWarning
@@ -52,7 +53,7 @@ export default function RootLayout({ children }: { children: ReactNode }) {
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="" />
         <link
-          href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400..700&family=Hanken+Grotesk:wght@400..600&display=swap"
+          href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400..700&display=swap"
           rel="stylesheet"
         />
         <link rel="stylesheet" href="/assets/system.css" />

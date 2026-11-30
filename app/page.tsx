@@ -109,7 +109,7 @@ export default function Home() {
             <div className="nav__item"><a className="nav__link" href="#prices">Prices</a></div>
             <div className="nav__item"><a className="nav__link" href="#faq">Questions</a></div>
           </nav>
-          <a className="nav__logo" href="#top">sugme</a>
+          <a className="nav__logo" href="#top"><img src="/logo.svg" alt="sugme" width="115" height="28" /></a>
           <div className="nav__actions">
             <a className="btn btn--primary" href="#book">{MAIN_ACTION}</a>
           </div>
@@ -392,7 +392,7 @@ export default function Home() {
           <div className="closing__links">
             <div className="grid">
               <div className="span-4 stack-4">
-                <a className="nav__logo" href="#top">sugme</a>
+                <a className="nav__logo" href="#top"><img src="/logo.svg" alt="sugme" width="115" height="28" /></a>
                 <p className="footer__lede">Marketing systems for local firms.</p>
               </div>
               <div className="span-2 footer__col"><h3>Services</h3><ul><li><a href="#services">Websites</a></li><li><a href="#services">AI assistants</a></li><li><a href="#services">CRM and ads</a></li></ul></div>

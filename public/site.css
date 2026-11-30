@@ -1,15 +1,16 @@
 /* page CSS: only what sits inside a visual and the kit lacks */
 :root {
-  --p-bg: #eeecea; --p-surface: #e4e1dd; --p-ink: #333231; --p-muted: #625f5b;
-  --p-accent: #5c6b54; --p-accent-ink: #ffffff; --p-action: #5c6b54; --p-action-ink: #ffffff;
-  --p-inv-bg: #333231; --p-inv-surface: #3e3d3c; --p-inv-ink: #eeecea; --p-inv-muted: #adaba9;
-  --p-inv-accent: #eeecea; --p-inv-accent-ink: #333231; --p-inv-action: #eeecea; --p-inv-action-ink: #333231;
-  --font-display: "Newsreader", Georgia, serif;
-  --font-text: "Hanken Grotesk", system-ui, sans-serif;
-  --display-weight: 400;
-  --display-tracking: -0.018em;
-  --display-tracking-xl: -0.025em;
-  --ly-scale: 1.06;
+  --p-bg: #e8e8e3; --p-surface: #dcdcd6; --p-ink: #181715; --p-muted: #5c5b56;
+  --p-accent: #bfb21a; --p-accent-ink: #181715; --p-action: #181715; --p-action-ink: #e8e8e3;
+  --p-inv-bg: #181715; --p-inv-surface: #242321; --p-inv-ink: #e8e8e3; --p-inv-muted: #91908d;
+  --p-inv-accent: #bfb21a; --p-inv-accent-ink: #181715; --p-inv-action: #bfb21a; --p-inv-action-ink: #181715;
+  --font-display: "Schibsted Grotesk", system-ui, sans-serif;
+  --font-text: "Schibsted Grotesk", system-ui, sans-serif;
+  /* 500 on headings: the client asked for a firmer, more corporate voice than the kit's 400 */
+  --display-weight: 500;
+  --display-tracking: -0.035em;
+  --display-tracking-xl: -0.042em;
+  --ly-scale: 0.98;
 }
 
 /* the hero's picture is a UI window on the surface ground, cut by the frame's foot */
@@ -35,7 +36,7 @@
 @media (max-width: 639px) { .book__panel { padding: var(--s-5); } }
 
 /* selection and caret in the palette */
-::selection { background: color-mix(in oklab, var(--p-accent) 28%, transparent); }
+::selection { background: color-mix(in oklab, var(--p-accent) 45%, transparent); }
 input { caret-color: var(--p-accent); }
 
 .mo-pc__visuals.ground-base { background: var(--surface); }
@@ -55,3 +56,11 @@ input { caret-color: var(--p-accent); }
 
 .book__tools { display: flex; align-items: center; gap: var(--s-3); margin-top: var(--s-5); }
 .book__tools img { width: 24px; height: 24px; }
+
+/* the logo: mark and wordmark as one SVG */
+.nav__logo img { display: block; height: 28px; width: auto; }
+@media (max-width: 639px) { .nav__logo img { height: 24px; } }
+.closing__links .nav__logo img { height: 32px; }
+
+/* Schibsted Grotesk's tabular figures also widen the comma and colon ($1 ,900, 23 : 14): proportional figures here */
+.t-stat, .ui, .ui *, .rows__value { font-variant-numeric: proportional-nums; font-feature-settings: "tnum" 0; }
