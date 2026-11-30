@@ -1,6 +1,5 @@
-/** Static export: the site is plain HTML, CSS and the design kit's scripts. */
+/** Plain Next.js build (no static export): /api/lead runs on the server and sends form leads to Telegram. */
 const nextConfig = {
-  output: 'export',
   images: { unoptimized: true },
   trailingSlash: false,
 };

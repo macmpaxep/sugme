@@ -73,3 +73,6 @@ html[lang="ru"] h1, html[lang="ru"] h2, html[lang="ru"] h3 { hyphens: manual; }
 .nav__lang { margin-right: var(--s-4); }
 .footer__lang { color: inherit; }
 @media (max-width: 1023px) { .nav__actions .nav__lang { display: none; } }
+
+/* the form's honeypot: off screen for people, still in the DOM for bots */
+.form__trap { position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0; }

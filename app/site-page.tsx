@@ -274,7 +274,7 @@ export default function SitePage({ t }: { t: Content }) {
           </div>
         </section>
 
-        {/* BOOK: booking-form. No form service yet: the mailto on .example stands in. */}
+        {/* BOOK: booking-form. Sent by fetch to /api/lead, which posts it to Telegram; the mailto is the no-JS fallback. */}
         <section className="section" id="book" style={css({ '--hm': 2 })} aria-labelledby="book-h">
           <div className="wrap grid grid--top">
             <div className="span-5 stack-4">
@@ -292,8 +292,9 @@ export default function SitePage({ t }: { t: Content }) {
               </div>
             </div>
             <div className="book__panel span-6 start-7">
-              <form className="form" action="mailto:hello@sugme.example" method="post" encType="text/plain" data-endpoint="" data-sent={t.book.sent} noValidate>
+              <form className="form" action="mailto:hello@sugme.example" method="post" encType="text/plain" data-endpoint="/api/lead" data-sent={t.book.sent} data-sending={t.book.sending} data-failed={t.book.failed} noValidate>
                 <input type="hidden" name="lang" value={t.lang} />
+                <input className="form__trap" type="text" name="company_url" tabIndex={-1} autoComplete="off" aria-hidden="true" />
                 <div className="field"><label htmlFor="f-name">{f.name}</label>
                   <input id="f-name" name="name" type="text" autoComplete="name" required aria-describedby="f-name-err" />
                   <p className="field__error" id="f-name-err" hidden>{f.nameErr}</p></div>

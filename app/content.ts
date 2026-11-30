@@ -36,7 +36,7 @@ export type Content = {
   book: {
     lead: string; next: string[]; aria: string; notes: Note[];
     fields: { name: string; nameErr: string; email: string; emailErr: string; site: string; siteErr: string; type: string; typeErr: string; need: string; needErr: string };
-    sent: string; reply: string;
+    sent: string; sending: string; failed: string; reply: string;
   };
   close: { h2: string; lead: string };
   footer: {
@@ -168,6 +168,8 @@ export const en: Content = {
       need: 'What should change first', needErr: 'Write one thing you want to fix.',
     },
     sent: 'Your growth call request is in. We reply within one business day.',
+    sending: 'Sending…',
+    failed: 'Not sent: the connection failed. Your answers are still here, try again.',
     reply: 'We reply within one business day.',
   },
   close: { h2: 'One system for every new client', lead: 'Website, assistant, CRM and ads from one team. Launch from $1,900.' },
@@ -304,6 +306,8 @@ export const ru: Content = {
       need: 'Что хотите изменить в первую очередь', needErr: 'Напишите одну задачу.',
     },
     sent: 'Заявка на разбор отправлена. Ответим в течение рабочего дня.',
+    sending: 'Отправляем…',
+    failed: 'Не отправилось: связь прервалась. Ваши ответы на месте, попробуйте ещё раз.',
     reply: 'Ответим в течение рабочего дня.',
   },
   close: { h2: 'Одна система для каждого нового клиента', lead: 'Сайт, ассистент, CRM и реклама от одной команды. Запуск от $1,900.' },
