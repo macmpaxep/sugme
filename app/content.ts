@@ -31,6 +31,10 @@ export type Content = {
     s2: { h3: string; p: string; aria: string; icon: string; title: string; q: string; a: [string, string, string]; input: string };
     s3: { h3: string; p: string; aria: string; title: string; count: string; items: string[] };
   };
+  work: {
+    h2: string; lead: string; visit: string;
+    items: { slug: string; name: string; url: string; kind: string; line: string; tags: string[] }[];
+  };
   prices: { h2: string; muted: string; badge: string; toolsLabel: string; plans: Plan[] };
   faq: { h2: string; lead: string; aria: string; notes: Note[]; items: [string, string][] };
   book: {
@@ -117,6 +121,22 @@ export const en: Content = {
       items: ['Visit booked, Saturday 10:30', 'Confirmation sent by text', 'Reminder a day before', 'Review request after the visit', 'Recall in six months'],
     },
   },
+  work: {
+    h2: 'Recent work',
+    lead: 'Sites we built and run. All three are live: open one and click around.',
+    visit: 'Open site',
+    items: [
+      { slug: 'besconnect', name: 'BESconnect', url: 'https://besconnect.com', kind: 'Business directory and news',
+        line: 'A directory of international companies and entrepreneurs with a business news feed, in Russian and English.',
+        tags: ['Next.js', 'RU and EN', 'Catalog'] },
+      { slug: 'ozgerim', name: 'Özgerim Holding', url: 'https://ozgerim.com', kind: 'Investment holding',
+        line: 'A corporate site for funds, real estate and construction: six business lines, projects, the president and press.',
+        tags: ['Next.js', 'Corporate site', 'WhatsApp'] },
+      { slug: 'unibp', name: 'University of Budget Projecting', url: 'https://unibp.cc', kind: 'Online investing school',
+        line: 'A one-screen landing page for a 12-month stock-investing course, with sign-up straight into WhatsApp.',
+        tags: ['Next.js', 'Landing page', 'WhatsApp sign-up'] },
+    ],
+  },
   prices: {
     h2: 'Prices.', muted: 'The same figures in euros for Europe.', badge: 'Recommended', toolsLabel: 'Tools included',
     plans: [
@@ -179,7 +199,7 @@ export const en: Content = {
     lede: 'Marketing systems for local firms.',
     cols: [
       { h3: 'Services', links: [['#services', 'Websites'], ['#services', 'AI assistants'], ['#services', 'CRM and ads']] },
-      { h3: 'How it works', links: [['#how', 'From enquiry to booking']] },
+      { h3: 'How it works', links: [['#how', 'From enquiry to booking'], ['#work', 'Recent work']] },
       { h3: 'Prices', links: [['#prices', 'Launch'], ['#prices', 'Growth'], ['#prices', 'Scale']] },
       { h3: 'Questions', links: [['#faq', 'Answers'], ['#book', 'Contact']] },
     ],
@@ -256,6 +276,22 @@ export const ru: Content = {
       items: ['Запись на субботу, 10:30', 'Подтверждение отправлено', 'Напоминание за день', 'Просьба об отзыве после визита', 'Повторный визит через полгода'],
     },
   },
+  work: {
+    h2: 'Наши работы',
+    lead: 'Сайты, которые мы сделали и ведём. Все работают: откройте и посмотрите сами.',
+    visit: 'Открыть сайт',
+    items: [
+      { slug: 'besconnect', name: 'BESconnect', url: 'https://besconnect.com', kind: 'Деловой каталог и новости',
+        line: 'Каталог международных компаний и предпринимателей с лентой деловых новостей, на русском и английском.',
+        tags: ['Next.js', 'RU и EN', 'Каталог'] },
+      { slug: 'ozgerim', name: 'Özgerim Holding', url: 'https://ozgerim.com', kind: 'Инвестиционный холдинг',
+        line: 'Корпоративный сайт холдинга: фонды, недвижимость и строительство, шесть направлений, проекты, президент и пресса.',
+        tags: ['Next.js', 'Корпоративный сайт', 'WhatsApp'] },
+      { slug: 'unibp', name: 'University of Budget Projecting', url: 'https://unibp.cc', kind: 'Онлайн-школа инвестиций',
+        line: 'Лендинг годовой программы обучения инвестициям в акции, запись сразу в WhatsApp.',
+        tags: ['Next.js', 'Лендинг', 'Запись в WhatsApp'] },
+    ],
+  },
   prices: {
     h2: 'Цены.', muted: 'Фиксированные, в тенге.', badge: 'Рекомендуем', toolsLabel: 'Что подключаем',
     plans: [
@@ -318,7 +354,7 @@ export const ru: Content = {
     lede: 'Маркетинговые системы для сферы услуг.',
     cols: [
       { h3: 'Услуги', links: [['#services', 'Сайты'], ['#services', 'ИИ-ассистенты'], ['#services', 'CRM и реклама']] },
-      { h3: 'Как работаем', links: [['#how', 'От заявки до записи']] },
+      { h3: 'Как работаем', links: [['#how', 'От заявки до записи'], ['#work', 'Наши работы']] },
       { h3: 'Цены', links: [['#prices', 'Запуск'], ['#prices', 'Рост'], ['#prices', 'Масштаб']] },
       { h3: 'Вопросы', links: [['#faq', 'Ответы'], ['#book', 'Контакты']] },
     ],

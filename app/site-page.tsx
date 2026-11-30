@@ -227,6 +227,30 @@ export default function SitePage({ t }: { t: Content }) {
           </div>
         </section>
 
+        {/* WORK: three live sites, each a screenshot of its first screen that opens the site */}
+        <section className="section" id="work" style={css({ '--hm': 2 })} aria-labelledby="work-h">
+          <div className="wrap">
+            <div className="section-head">
+              <h2 id="work-h">{t.work.h2}</h2>
+              <p>{t.work.lead}</p>
+            </div>
+            <div className="grid works">
+              {t.work.items.map((w) => (
+                <a key={w.slug} className="work span-4" href={w.url} target="_blank" rel="noopener">
+                  <figure className="work__shot"><img src={`/work/${w.slug}-desktop.jpg`} alt={`${w.name}: ${w.kind}`} width="1600" height="1000" loading="lazy" decoding="async" /></figure>
+                  <div className="work__text">
+                    <p className="work__kind t-small muted">{w.kind}</p>
+                    <h3>{w.name}</h3>
+                    <p>{w.line}</p>
+                    <ul className="work__tags" aria-label={t.work.visit}>{w.tags.map((g) => <li key={g}>{g}</li>)}</ul>
+                    <span className="link work__go">{t.work.visit}<Arrow /></span>
+                  </div>
+                </a>
+              ))}
+            </div>
+          </div>
+        </section>
+
         {/* PRICES: pricing-three, fixed prices, no switch */}
         <section className="section" id="prices" style={css({ '--hm': 2 })} aria-labelledby="prices-h">
           <div className="wrap">
