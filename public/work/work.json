@@ -1,0 +1,65 @@
+{
+  "captured": "2026-11-30",
+  "screenshots": "First screen only. Desktop 1440x900 at 2x, resized to 1600px wide. Phone 390x844 at 2x (mobile emulation, iPhone user agent), 780px wide. JPEG quality 80.",
+  "sites": [
+    {
+      "slug": "besconnect",
+      "url": "https://besconnect.com",
+      "title": "BESconnect — международные компании и предприниматели",
+      "description": "Каталог международных компаний, предпринимателей и деловые новости.",
+      "what_en": "A directory of international companies and entrepreneurs, with a business news feed.",
+      "what_ru": "Каталог международных компаний и предпринимателей с лентой деловых новостей.",
+      "languages": ["ru", "en"],
+      "features": [
+        "Russian and English versions (RU/EN switch, /ru and /en)",
+        "Company directory, including a list of the largest companies by headcount",
+        "Entrepreneurs section",
+        "News feed with a lead story and latest items credited to their sources (Forbes, CNBC, The Economic Times)"
+      ],
+      "tech": "Next.js (X-Powered-By: Next.js), served by nginx",
+      "desktop": "/work/besconnect-desktop.jpg",
+      "phone": "/work/besconnect-phone.jpg"
+    },
+    {
+      "slug": "ozgerim",
+      "url": "https://ozgerim.com",
+      "title": "Özgerim Holding — инвестиционный холдинг: фонды, недвижимость, строительство",
+      "description": "Özgerim Holding: хедж-фонды, инвестиции в недвижимость, строительство, благотворительность и издание книг. Президент холдинга — Айбар Абилов.",
+      "what_en": "An investment holding company: hedge funds, real estate investment, construction, charity and book publishing.",
+      "what_ru": "Инвестиционный холдинг: хедж-фонды, инвестиции в недвижимость, строительство, благотворительность и издание книг.",
+      "languages": ["ru"],
+      "features": [
+        "Full-screen city photo hero",
+        "The holding's six business lines",
+        "Track record ('Что холдинг сделал к сегодняшнему дню')",
+        "President's page section (Айбар Абилов)",
+        "Media mentions",
+        "Featured projects",
+        "Book section ('Тетрадь в клетку')",
+        "Contacts with a WhatsApp link (wa.me) and email"
+      ],
+      "tech": "Next.js (X-Powered-By: Next.js), served by nginx",
+      "desktop": "/work/ozgerim-desktop.jpg",
+      "phone": "/work/ozgerim-phone.jpg"
+    },
+    {
+      "slug": "unibp",
+      "url": "https://unibp.cc",
+      "title": "University of Budget Projecting — обучение инвестициям в акции на 12 месяцев",
+      "description": "Год обучения и сопровождения по инвестициям в акции с куратором и пожизненный доступ к авторским материалам.",
+      "what_en": "A 12-month course in stock investing with a mentor, with lifetime access to the course materials.",
+      "what_ru": "Годовая программа обучения инвестициям в акции с куратором и пожизненным доступом к материалам.",
+      "languages": ["ru"],
+      "features": [
+        "One-screen landing page",
+        "Portfolio and trade cards as the hero picture",
+        "Sign-up buttons that open a WhatsApp chat (wa.me) with a ready first message",
+        "'Результаты учеников' (student results) button",
+        "Investment-risk disclaimer in the footer"
+      ],
+      "tech": "Next.js (X-Powered-By: Next.js), served by nginx",
+      "desktop": "/work/unibp-desktop.jpg",
+      "phone": "/work/unibp-phone.jpg"
+    }
+  ]
+}
