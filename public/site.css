@@ -1,0 +1,57 @@
+/* page CSS: only what sits inside a visual and the kit lacks */
+:root {
+  --p-bg: #eeecea; --p-surface: #e4e1dd; --p-ink: #333231; --p-muted: #625f5b;
+  --p-accent: #5c6b54; --p-accent-ink: #ffffff; --p-action: #5c6b54; --p-action-ink: #ffffff;
+  --p-inv-bg: #333231; --p-inv-surface: #3e3d3c; --p-inv-ink: #eeecea; --p-inv-muted: #adaba9;
+  --p-inv-accent: #eeecea; --p-inv-accent-ink: #333231; --p-inv-action: #eeecea; --p-inv-action-ink: #333231;
+  --font-display: "Newsreader", Georgia, serif;
+  --font-text: "Hanken Grotesk", system-ui, sans-serif;
+  --display-weight: 400;
+  --display-tracking: -0.018em;
+  --display-tracking-xl: -0.025em;
+  --ly-scale: 1.06;
+}
+
+/* the hero's picture is a UI window on the surface ground, cut by the frame's foot */
+.hero__media--ui .stage { position: absolute; inset: 0; }
+
+/* service rows: the name and the price on one line, the line under them across the row */
+#services .rows > li > p { grid-column: 1 / -1; margin: 0; }
+@media (min-width: 640px) { #services .rows .rows__value { white-space: nowrap; } }
+@media (max-width: 639px) { #services .rows .rows__value { text-align: right; max-width: 9em; } }
+
+/* the tools diagram fills its split frame on the surface ground */
+.frame--tools { background: var(--surface); border-radius: var(--r-lg); display: grid; place-items: center; padding: var(--s-6); min-height: 600px; }
+@media (max-width: 1023px) { .frame--tools { min-height: 420px; margin-top: var(--s-7); } }
+.frame--tools .dg { width: 100%; }
+
+/* pinned-chapters: each step's visual is a UI window on a surface panel */
+.mo-pc__visual--ui { margin: 0; position: relative; background: var(--surface); border-radius: var(--r-lg); overflow: hidden; aspect-ratio: 4 / 3; color: var(--p-ink); }
+.mo-pc__visual--ui .stage { position: absolute; inset: 0; }
+.ui-note__ico img { display: block; width: 16px; height: 16px; }
+
+/* the booking form on the alternate ground */
+.book__panel { background: var(--surface); border-radius: var(--r-lg); padding: var(--s-7); }
+@media (max-width: 639px) { .book__panel { padding: var(--s-5); } }
+
+/* selection and caret in the palette */
+::selection { background: color-mix(in oklab, var(--p-accent) 28%, transparent); }
+input { caret-color: var(--p-accent); }
+
+.mo-pc__visuals.ground-base { background: var(--surface); }
+.services__more { margin-top: var(--s-5); }
+/* on a phone the chat alone carries the hero's picture */
+@media (max-width: 639px) { .hero__media--ui .ly-float { display: none; } }
+
+/* plans: the real tools each plan sets up, in their own colours */
+.plan__tools { display: flex; gap: var(--s-3); list-style: none; margin: 0; padding: 0; }
+.plan__tools img { display: block; width: 20px; height: 20px; object-fit: contain; }
+.plan__who .badge { margin-right: var(--s-2); }
+@media (max-width: 639px) { .card--plan .plan__who { display: none; } .card--plan.is-featured .plan__who { display: block; } }
+
+/* the FAQ's picture: the hand-over to a person, on the surface ground */
+.faq__visual { position: relative; height: 260px; margin-top: var(--s-6); background: var(--surface); border-radius: var(--r-lg); overflow: hidden; }
+.faq__visual .stage { position: absolute; inset: 0; }
+
+.book__tools { display: flex; align-items: center; gap: var(--s-3); margin-top: var(--s-5); }
+.book__tools img { width: 24px; height: 24px; }
