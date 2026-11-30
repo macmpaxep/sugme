@@ -6,14 +6,14 @@ export const metadata: Metadata = {
   metadataBase: new URL('https://sugme.com'),
   title: 'sugme: маркетинг для клиник, юристов и сферы услуг',
   description:
-    'Удалённая маркетинговая команда из Казахстана: сайты, ИИ-ассистенты, amoCRM и Битрикс24, Яндекс Директ и таргет для бизнеса в сфере услуг. Запуск от $1,900.',
+    'Удалённая маркетинговая команда из Казахстана: сайты, ИИ-ассистенты, amoCRM и Битрикс24, Яндекс Директ и таргет для бизнеса в сфере услуг. Запуск от 105 000 ₸.',
   icons: { icon: '/favicon.svg' },
   alternates: { languages: { en: '/' } },
   openGraph: {
     type: 'website',
     locale: 'ru_RU',
     title: 'sugme: маркетинг для клиник, юристов и сферы услуг',
-    description: 'Сайт, ИИ-ассистент, CRM и реклама в одной системе. Запуск от $1,900.',
+    description: 'Сайт, ИИ-ассистент, CRM и реклама в одной системе. Запуск от 105 000 ₸.',
     images: ['/share.jpg'],
   },
   twitter: { card: 'summary_large_image' },
