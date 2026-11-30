@@ -64,3 +64,12 @@ input { caret-color: var(--p-accent); }
 
 /* Schibsted Grotesk's tabular figures also widen the comma and colon ($1 ,900, 23 : 14): proportional figures here */
 .t-stat, .ui, .ui *, .rows__value { font-variant-numeric: proportional-nums; font-feature-settings: "tnum" 0; }
+
+/* /ru: Schibsted Grotesk has no Cyrillic; Golos Text carries the Russian page, Schibsted stays as the Latin fallback */
+html[lang="ru"] { --font-display: "Golos Text", "Schibsted Grotesk", system-ui, sans-serif; --font-text: "Golos Text", "Schibsted Grotesk", system-ui, sans-serif; --display-tracking: -0.025em; --display-tracking-xl: -0.03em; }
+html[lang="ru"] h1, html[lang="ru"] h2, html[lang="ru"] h3 { hyphens: manual; }
+
+/* the language switch: a quiet link beside the main action, and again in the footer's legal row */
+.nav__lang { margin-right: var(--s-4); }
+.footer__lang { color: inherit; }
+@media (max-width: 1023px) { .nav__actions .nav__lang { display: none; } }
