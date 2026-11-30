@@ -9,6 +9,7 @@ export const dynamic = 'force-dynamic';
 const FIELDS: [string, string][] = [
   ['name', 'Имя'],
   ['email', 'Почта'],
+  ['whatsapp', 'WhatsApp'],
   ['website', 'Сайт'],
   ['business', 'Бизнес'],
   ['need', 'Задача'],
@@ -33,7 +34,10 @@ export async function POST(req: Request) {
   if (String(form.get('company_url') || '').trim()) return Response.json({ ok: true });
 
   const get = (k: string) => clip(String(form.get(k) || '').trim());
-  if (!get('name') || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(get('email'))) {
+  const emailOk = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(get('email'));
+  const waDigits = get('whatsapp').replace(/\D/g, '');
+  const waOk = waDigits.length >= 7 && waDigits.length <= 15;
+  if (!get('name') || !(emailOk || waOk)) {
     return Response.json({ ok: false, error: 'missing fields' }, { status: 400 });
   }
 
@@ -43,6 +47,7 @@ export async function POST(req: Request) {
     const v = get(k);
     if (v) lines.push(`<b>${label}:</b> ${esc(v)}`);
   }
+  if (waOk) lines.push('', `<a href="https://wa.me/${waDigits}">Написать в WhatsApp</a>`);
 
   let res: Response;
   try {

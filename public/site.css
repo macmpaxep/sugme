@@ -76,3 +76,15 @@ html[lang="ru"] h1, html[lang="ru"] h2, html[lang="ru"] h3 { hyphens: manual; }
 
 /* the form's honeypot: off screen for people, still in the DOM for bots */
 .form__trap { position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0; }
+
+/* sections hold at least their screens on wide desktops too, and grow when the words need more room
+   (the Russian rows overflowed a 900px-high screen and the next section covered the last link) */
+@media (min-width: 1280px) {
+  main > :is(section, .section):not(.hero, .section--hero, #how), footer.closing {
+    height: auto; min-height: calc(var(--h, 1) * 100vh); min-height: calc(var(--h, 1) * 100svh);
+  }
+}
+
+/* the WhatsApp button beside the form's submit */
+.btn--wa { gap: var(--s-2); }
+.btn--wa img { display: block; width: 18px; height: 18px; flex: none; }

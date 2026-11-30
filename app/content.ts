@@ -35,7 +35,8 @@ export type Content = {
   faq: { h2: string; lead: string; aria: string; notes: Note[]; items: [string, string][] };
   book: {
     lead: string; next: string[]; aria: string; notes: Note[];
-    fields: { name: string; nameErr: string; email: string; emailErr: string; site: string; siteErr: string; type: string; typeErr: string; need: string; needErr: string };
+    fields: { name: string; nameErr: string; contact: 'email' | 'whatsapp'; email: string; emailErr: string; site: string; siteErr: string; type: string; typeErr: string; need: string; needErr: string };
+    wa: string; waText: string;
     sent: string; sending: string; failed: string; reply: string;
   };
   close: { h2: string; lead: string };
@@ -161,12 +162,13 @@ export const en: Content = {
       { icon: 'zoom-icon', title: 'Prefer Zoom?', time: '1m', body: 'Reply to the confirmation and we switch' },
     ],
     fields: {
-      name: 'Name', nameErr: 'Write your name.',
+      name: 'Name', nameErr: 'Write your name.', contact: 'email',
       email: 'Work email', emailErr: 'Write an email address with an @, like name@clinic.com.',
       site: 'Business website', siteErr: 'Write your website address.',
       type: 'Type of business', typeErr: 'Write what your business does, like dental clinic.',
       need: 'What should change first', needErr: 'Write one thing you want to fix.',
     },
+    wa: 'Contact via WhatsApp', waText: 'Hi! I found sugme.com and want to talk about marketing for my business.',
     sent: 'Your growth call request is in. We reply within one business day.',
     sending: 'Sending…',
     failed: 'Not sent: the connection failed. Your answers are still here, try again.',
@@ -230,9 +232,9 @@ export const ru: Content = {
     s1: {
       h3: 'Реклама и карты',
       p: 'Яндекс, Google, Instagram и карточка в картах ведут людей в одно место: на сайт или в чат.',
-      aria: 'Новые заявки приходят из Яндекс Директа, Instagram и с пропущенного звонка',
+      aria: 'Новые заявки приходят из Google Ads, Instagram и с пропущенного звонка',
       notes: [
-        { icon: 'yandex-ru', title: 'Заявка из Яндекс Директа', time: 'сейчас', body: 'Отбеливание, спрашивает цену' },
+        { icon: 'google-ads', title: 'Заявка из Google Ads', time: 'сейчас', body: 'Отбеливание, спрашивает цену' },
         { icon: 'instagram-icon', title: 'Сообщение в Instagram', time: '4 мин', body: 'Работаете ли в субботу?' },
         { icon: 'ui:phone', title: 'Пропущенный звонок, 19:42', time: '12 мин', body: 'Ушло сообщение со ссылкой на запись' },
       ],
@@ -299,12 +301,13 @@ export const ru: Content = {
       { icon: 'telegram', title: 'Удобнее в Telegram?', time: '1 мин', body: 'Ответьте на подтверждение, и мы перенесём' },
     ],
     fields: {
-      name: 'Имя', nameErr: 'Напишите ваше имя.',
-      email: 'Рабочая почта', emailErr: 'Напишите адрес с @, например name@clinic.kz.',
+      name: 'Имя', nameErr: 'Напишите ваше имя.', contact: 'whatsapp',
+      email: 'Номер WhatsApp', emailErr: 'Напишите номер с кодом страны, например +7 701 123 45 67.',
       site: 'Сайт или Instagram', siteErr: 'Напишите адрес сайта или аккаунта.',
       type: 'Чем занимается бизнес', typeErr: 'Напишите сферу, например стоматология.',
       need: 'Что хотите изменить в первую очередь', needErr: 'Напишите одну задачу.',
     },
+    wa: 'Написать в WhatsApp', waText: 'Здравствуйте! Пишу с сайта sugme.com, хочу обсудить маркетинг для бизнеса.',
     sent: 'Заявка на разбор отправлена. Ответим в течение рабочего дня.',
     sending: 'Отправляем…',
     failed: 'Не отправилось: связь прервалась. Ваши ответы на месте, попробуйте ещё раз.',
